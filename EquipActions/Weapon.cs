@@ -1,0 +1,1 @@
+﻿public enum Weapon { None, Sword, Dagger, VinsBow }

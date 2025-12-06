@@ -1,0 +1,1 @@
+﻿public enum DamageType { Normal, Decoding, Diseased }

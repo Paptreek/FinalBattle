@@ -1,0 +1,1 @@
+﻿public enum AttackModifier { None, StoneArmor, ObjectSight }

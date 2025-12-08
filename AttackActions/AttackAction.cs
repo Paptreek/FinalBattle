@@ -41,7 +41,16 @@
 
                 if (choice == target.Number && attackRoll == 1)
                 {
-                    Console.WriteLine($"\n{character.Name}({character.Number}) used {attackName} against {target.Name}({target.Number}) and dealt {damageAmount} damage!");
+                    Console.Write($"\n{character.Name}({character.Number}) used {attackName} against {target.Name}({target.Number}) and dealt ");
+                    if (targetParty == game.HeroParty.PartyMembers)
+                    {
+                        ConsoleHelper.Write($"{damageAmount} ", ConsoleColor.Red);
+                    }
+                    else
+                    {
+                        ConsoleHelper.Write($"{damageAmount} ", ConsoleColor.Green);
+                    }
+                    Console.WriteLine($"damage!");
 
                     target.TakeDamage(damageAmount, attack);
 

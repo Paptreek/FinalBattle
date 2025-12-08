@@ -27,11 +27,10 @@ public class MonsterParty : Party
     {
         Items.Add(ConsumableItem.HealthPotion);
         Weapons.Add(Weapon.Dagger);
-        //Weapons.Add(Weapon.Dagger);
 
         PartyMembers.Add(new Skeleton(1));
-        PartyMembers.Add(new Goblin(2));
-        PartyMembers.Add(new Skeleton(3));
+        PartyMembers.Add(new Skeleton(2));
+        PartyMembers.Add(new Goblin(3));
         PartyMembers.Add(new Goblin(4));
     }
 

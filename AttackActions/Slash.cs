@@ -2,8 +2,9 @@
 {
     public class Slash : AttackAction
     {
+        private readonly Random _damage = new();
         public override string Name { get; } = "SLASH";
-        public override int AttackDamage { get; } = 2;
+        public override int AttackDamage => _damage.Next(1, 3);
         public override DamageType DamageType { get; } = DamageType.Normal;
         public override int AttackRoll() => 1;
 

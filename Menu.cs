@@ -38,6 +38,8 @@ public class Menu
 
         if (currentParty.IsHuman)
         {
+            ConsoleHelper.WriteLine($"\nIt is {character.Name}'s turn!", ConsoleColor.Cyan);
+
             ConsoleHelper.WriteLine($"\n[Available Actions]", ConsoleColor.White);
             Console.WriteLine($"-------------------");
             Console.WriteLine($"1 - Attack");
@@ -73,8 +75,7 @@ public class Menu
                 case 4:
                     PrintSkipTurn(character);
                     break;
-            }
-            ;
+            };
         }
         else
         {
